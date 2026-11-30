@@ -1,0 +1,31 @@
+
+> page-router@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.219.121:3000
+✓ Ready in 1152ms
+✓ Running next.config.ts took 117ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+✓ Generated agent feedback instructions in AGENTS.md. Set `experimental.agentFeedback: false` in next.config to disable.
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\Users\\SAMSUNG\\Desktop\\Eastsoft\\EST-16\\next\\EST-16-Next\\page-router\\node_modules\\next\\dist\\esm\\server\\base-http").
+○ Compiling / ...
+ GET / 200 in 323ms (next.js: 202ms, application-code: 120ms)
+✓ Compiled in 89ms
+✓ Compiled in 48ms
+ GET /Login 404 in 550ms (next.js: 528ms, application-code: 22ms)
+ GET /Login 404 in 34ms (next.js: 18ms, application-code: 16ms)
+ GET / 200 in 53ms (next.js: 36ms, application-code: 17ms)
+ GET / 200 in 46ms (next.js: 6ms, application-code: 40ms)
+ GET /Login 404 in 30ms (next.js: 14ms, application-code: 16ms)
+ GET /Login 404 in 26ms (next.js: 14ms, application-code: 11ms)
+ GET /Login 404 in 35ms (next.js: 15ms, application-code: 20ms)
+ GET /login 200 in 51ms (next.js: 35ms, application-code: 16ms)
