@@ -4,6 +4,8 @@ import "./globals.css";
 
 import { Metadata } from "next"
 import Footer from "@/components/Footer";
+import SmoothScroll from "@/components/SmoothScroll";
+import QueryProvider from "./providers/query-provider";
 
 export const metadata:Metadata = {
   title: 'VISTA',
@@ -18,10 +20,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="ko-KR"
       className="h-full antialiased"
     >
-      <body className="min-h-full flex flex-col">
-        <Header></Header>
-        <main className="flex-1">{children}</main>
-        <Footer></Footer>
+      <body className="min-h-full">
+        <SmoothScroll>
+          <Header></Header>
+          <main className="flex-1">
+            <QueryProvider>
+              {children}
+            </QueryProvider>
+          </main>
+          <Footer></Footer>
+        </SmoothScroll>
       </body>
     </html>
   );

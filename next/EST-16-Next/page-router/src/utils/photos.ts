@@ -1,4 +1,5 @@
 import { Photo } from "@/types/photo";
+import { cacheLife } from "next/cache";
 
 
 const BASE = 'https://picsum.photos'

@@ -1,4 +1,5 @@
 import { Metadata } from "next"
+import Link from "next/link"
 
 export const metadata:Metadata = {
   title: 'VISTA | Login'
@@ -9,8 +10,11 @@ export const metadata:Metadata = {
 function Page() {
   return (
     <>
-      <h2 className="text-3xl text-center p-10">로그인</h2>
-      <div>Page</div>
+      <div className="text-center">
+        <h2 className="text-3xl text-center p-10">로그인</h2>
+        <div>Page</div>
+        <Link href='/register' className="text-blue-500 underline mt-5 block">회원가입 하기</Link>
+      </div>
     </>
   )
 }
